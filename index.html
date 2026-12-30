@@ -3,218 +3,146 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <title>Luis Auris Ruiz | Desarrollador Fullstack</title>
-  <meta name="description" content="Desarrollador Fullstack con más de 6 años de experiencia en Laravel, Vue.js, MongoDB y AWS: CMS para medios, suscripciones con pagos en línea y sistemas académicos.">
+  <meta name="theme-color" content="#0b5747">
+  <title>Luis Auris Ruiz | Sistemas a medida, desarrollador Fullstack</title>
+  <meta name="description" content="Desarrollador Fullstack en Lima con más de 6 años creando sistemas a medida: restaurantes, medios digitales, escuelas, clínicas, ventas y suscripciones.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_PE">
-  <meta property="og:title" content="Luis Auris Ruiz | Desarrollador Fullstack">
-  <meta property="og:description" content="Laravel, Vue.js, MongoDB y AWS. CMS para medios, suscripciones con pagos en línea y sistemas académicos.">
+  <meta property="og:title" content="Luis Auris Ruiz | Sistemas a medida">
+  <meta property="og:description" content="Desarrollador Fullstack. Primero entiendo cómo trabaja tu gente, después escribo el código.">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..750&display=swap">
+  <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
-<header class="top wrap">
-  <a class="brand" href="#inicio">Luis Auris Ruiz</a>
-  <nav aria-label="Principal">
-    <ul>
-      <li><a href="#proyectos">Proyectos</a></li>
-      <li><a href="#experiencia">Experiencia</a></li>
-      <li><a href="#stack">Stack</a></li>
-      <li><a href="#contacto">Contacto</a></li>
-    </ul>
-  </nav>
-</header>
+<div class="mat">
+  <header class="top wrap">
+    <a class="brand" href="#contenido">Luis Auris Ruiz<span>Desarrollador Fullstack</span></a>
+    <nav aria-label="Principal">
+      <a href="#trabajos">Trabajos</a>
+      <a href="#experiencia">Experiencia</a>
+      <a class="btn" href="https://wa.me/51933480104?text=Hola%20Luis%2C%20vi%20tu%20portfolio%20y%20quiero%20conversar%20contigo.">WhatsApp</a>
+    </nav>
+  </header>
 
-<main id="contenido">
-  <section class="hero wrap" id="inicio">
-    <div class="hero-text">
-      <h1>Construyo plataformas de noticias, suscripciones y pagos.</h1>
-      <p class="lead">Soy Luis, desarrollador Fullstack. Llevo más de 6 años creando sistemas a medida con Laravel, Vue.js, MongoDB y AWS, desde el análisis hasta la puesta en producción.</p>
-      <div class="actions">
-        <a class="btn primary" href="https://wa.me/51933480104?text=Hola%20Luis%2C%20vi%20tu%20portfolio%20y%20quiero%20conversar%20contigo.">Escríbeme por WhatsApp</a>
-        <a class="btn" href="pdf/CV_Luis_Auris_Ruiz.pdf" download>Descargar CV</a>
-      </div>
+  <main id="contenido" class="wrap hero">
+    <h1><span class="pre">Hago sistemas a la medida de</span> <span class="fit"><span class="word">tu negocio</span></span></h1>
+    <div class="tape" aria-hidden="true"></div>
+
+    <div class="choices" role="group" aria-label="Elige un tipo de negocio" hidden>
+      <button type="button" data-key="negocio">Tu negocio</button>
+      <button type="button" data-key="restaurante">Restaurante</button>
+      <button type="button" data-key="medio">Medio digital</button>
+      <button type="button" data-key="escuela">Escuela</button>
+      <button type="button" data-key="clinica">Clínica</button>
+      <button type="button" data-key="tienda">Tienda</button>
+      <button type="button" data-key="suscriptores">Suscripciones</button>
     </div>
 
-    <div class="flows">
-      <h2>Qué pasa cuando alguien…</h2>
-      <div class="tabs" hidden>
-        <button type="button" id="tab-publicar" aria-controls="flow-publicar">publica</button>
-        <button type="button" id="tab-suscribir" aria-controls="flow-suscribir">se suscribe</button>
-        <button type="button" id="tab-buscar" aria-controls="flow-buscar">busca</button>
-      </div>
-
-      <div class="flow" id="flow-publicar">
-        <h3>Publica una nota</h3>
-        <ol>
-          <li><b>Cronos</b><span>La redacción publica desde el CMS, hecho en Laravel.</span></li>
-          <li><b>SQS</b><span>El cambio entra a una cola y el editor sigue trabajando.</span></li>
-          <li><b>Lambda y Step Functions</b><span>Coordinan qué limpiar en cada sitio: nota, portada y taxonomías.</span></li>
-          <li><b>CloudFront</b><span>Se invalida la caché web y AMP.</span></li>
-          <li><b>SNS</b><span>Avisa del resultado.</span></li>
-        </ol>
-      </div>
-
-      <div class="flow" id="flow-suscribir">
-        <h3>Se suscribe</h3>
-        <ol>
-          <li><b>LR Focus</b><span>El lector se registra o entra con Google o Facebook.</span></li>
-          <li><b>Mercado Pago</b><span>Autoriza el cobro recurrente del plan.</span></li>
-          <li><b>Webhook</b><span>Notifica cada pago al backend.</span></li>
-          <li><b>Suscripción</b><span>Pasa a activa, suspendida o inactiva.</span></li>
-          <li><b>Lambda@Edge</b><span>Decide si se muestra contenido premium o con publicidad.</span></li>
-        </ol>
-      </div>
-
-      <div class="flow" id="flow-buscar">
-        <h3>Busca un tema</h3>
-        <ol>
-          <li><b>Notas y recetas</b><span>El contenido de La República y Buenazo.</span></li>
-          <li><b>OpenAI</b><span>Convierte cada texto en un embedding.</span></li>
-          <li><b>MongoDB Atlas</b><span>Guarda los vectores con cuantización escalar y binaria.</span></li>
-          <li><b>Vector Search</b><span>Encuentra resultados por significado, además de por palabra.</span></li>
-          <li><b>RAG</b><span>Usa esos resultados como base para responder.</span></li>
-        </ol>
-      </div>
+    <svg class="pattern" aria-hidden="true" hidden></svg>
+    <div class="result" aria-live="polite">
+      <ul class="modules"><li>Tu gente</li><li>Tus procesos</li><li>Tus datos</li></ul>
+      <p class="proof">Cada negocio trabaja distinto. Elige un rubro y mira un sistema que ya hice.</p>
     </div>
-  </section>
+  </main>
+</div>
 
-  <section class="wrap" id="proyectos">
-    <h2 class="title">Proyectos</h2>
+<section class="wrap intro">
+  <h2>Primero entiendo cómo trabaja tu gente. Después escribo el código.</h2>
+  <div>
+    <p>Soy Luis. Llevo más de 6 años haciendo sistemas a medida de principio a fin: análisis, diseño, desarrollo, puesta en producción y capacitación de quienes los van a usar.</p>
+    <p><a href="pdf/CV_Luis_Auris_Ruiz.pdf" download>Descargar CV</a></p>
+  </div>
+</section>
 
-    <article class="project">
-      <header>
+<section class="works" id="trabajos">
+  <div class="wrap">
+    <h2>Trabajos</h2>
+    <div class="labels">
+      <article class="label">
         <h3>Cronos</h3>
-        <p>CMS multisitio del Grupo La República</p>
-      </header>
-      <div>
-        <p>El sistema con el que se publican La República, Líbero, El Popular, Wapa y Buenazo, entre otras marcas.</p>
+        <p class="what">El CMS con el que publican La República, Líbero, El Popular, Wapa y Buenazo, entre otras marcas.</p>
         <ul>
-          <li>Migré notas, revisiones, autores, imágenes y videos desde Arc Publishing.</li>
-          <li>Desarrollé el bloqueo de notas en tiempo real, los borradores con historial y la publicación programada.</li>
-          <li>Integré IA para la redacción: titulares, resúmenes, corrector y audio de las notas.</li>
-          <li>Automaticé la invalidación de caché y el envío de URLs a Google.</li>
+          <li>Migré todo el contenido desde Arc Publishing.</li>
+          <li>Hice el bloqueo de notas en tiempo real, los borradores con historial y la publicación programada.</li>
+          <li>Integré IA para titulares, resúmenes, corrección y audio.</li>
         </ul>
-        <p class="tech">Laravel, GraphQL, Vue 3, MongoDB Atlas, Redis, AWS, OpenAI</p>
-      </div>
-    </article>
-
-    <article class="project">
-      <header>
+        <p class="comp"><b>Composición</b> Laravel, GraphQL, Vue 3, MongoDB Atlas, Redis, AWS, OpenAI</p>
+      </article>
+      <article class="label">
         <h3>LR Focus</h3>
-        <p>Plataforma de suscripciones digitales</p>
-      </header>
-      <div>
-        <p>Registro, cobro y acceso al contenido premium, con el backoffice que usa el equipo para administrarlo.</p>
+        <p class="what">La plataforma de suscripciones digitales del Grupo La República.</p>
         <ul>
-          <li>Construí desde cero la API de autenticación, con pruebas automatizadas.</li>
-          <li>Integré suscripciones recurrentes con Mercado Pago: cobros, webhooks y cambio de tarjeta.</li>
-          <li>Desarrollé el muro de pago en el borde de la red, con Lambda@Edge.</li>
-          <li>Creé dashboards de ventas, ingresos y churn, y Misti, un agente de IA que responde consultas sobre ellos.</li>
+          <li>Construí desde cero la API de autenticación.</li>
+          <li>Integré cobros recurrentes con Mercado Pago y el muro de pago.</li>
+          <li>Creé los dashboards de ventas y Misti, un agente de IA que responde consultas sobre ellas.</li>
         </ul>
-        <p class="tech">Laravel, Inertia, Vue 3, Mercado Pago, Lambda@Edge, OpenAI</p>
-      </div>
-    </article>
-
-    <article class="project">
-      <header>
-        <h3>Programas Streaming</h3>
-        <p>Analítica de audiencia y redes</p>
-      </header>
-      <div>
-        <p>Diseñé el módulo que mide los programas de streaming del grupo en siete redes sociales.</p>
-        <ul>
-          <li>Sincroniza métricas cada hora desde YouTube, Meta y Metricool.</li>
-          <li>Asigna cada video a su programa y genera cierres semanales y mensuales.</li>
-          <li>Estima los ingresos de YouTube.</li>
-        </ul>
-        <p class="tech">Laravel, AWS Lambda, YouTube API, Meta Graph API, Metricool</p>
-      </div>
-    </article>
-
-    <article class="project">
-      <header>
+        <p class="comp"><b>Composición</b> Laravel, Inertia, Vue 3, Mercado Pago, Lambda@Edge, OpenAI</p>
+      </article>
+      <article class="label">
         <h3>CAEN Core</h3>
-        <p>Sistema académico del CAEN EPG</p>
-      </header>
-      <div>
-        <p>Reúne inscripción, admisión, matrícula, cobranzas, grados y títulos, y validaciones en un solo sistema.</p>
+        <p class="what">El sistema académico del Centro de Altos Estudios Nacionales.</p>
         <ul>
-          <li>Participé en el diseño, el desarrollo y la implementación.</li>
+          <li>Une inscripción, admisión, matrícula, cobranzas y grados.</li>
           <li>Migré y reestructuré las bases de datos.</li>
-          <li>Capacité a las personas que lo usan a diario.</li>
+          <li>Capacité a las personas que lo usan.</li>
         </ul>
-        <p class="tech">Laravel, Vue 2, Bootstrap 4, MySQL</p>
-      </div>
-    </article>
-
-    <h3 class="sub">También hice</h3>
-    <ul class="more">
-      <li><b>Capacitaciones</b><span>Cursos para colaboradores, con cuestionarios calificados y certificados en PDF.</span></li>
-      <li><b>Ventas con facturación electrónica</b><span>Emisión de comprobantes para SUNAT con Greenter.</span></li>
-      <li><b>Gestión de restaurante</b><span>Mesas, pedidos, inventario y caja, con Laravel y Vue.js.</span></li>
-      <li><b><a href="https://packagist.org/packages/luisrolespermisos/luispermisos">Roles y permisos</a></b><span>Paquete propio para Laravel, publicado en Packagist.</span></li>
-      <li><b><a href="https://github.com/luisfruiz19/repository">Repository</a></b><span>Paquete para Laravel que genera controladores y repositorios.</span></li>
-    </ul>
-  </section>
-
-  <section class="wrap" id="experiencia">
-    <h2 class="title">Experiencia</h2>
-    <ol class="jobs">
-      <li>
-        <p class="when">2022 – actualidad</p>
-        <div><h3>Grupo La República Publicaciones</h3><p>Desarrollador Fullstack. Backend, frontend e infraestructura de los productos digitales del grupo.</p></div>
-      </li>
-      <li>
-        <p class="when">2020 – 2025</p>
-        <div><h3>Centro de Altos Estudios Nacionales (CAEN EPG)</h3><p>Sistema académico institucional y aplicaciones web para la gestión administrativa.</p></div>
-      </li>
-      <li>
-        <p class="when">2018 – 2019</p>
-        <div><h3>Policlínico Madre del Amor Hermoso</h3><p>Sistema de gestión clínica en Java y SQL Server para pacientes, historias médicas y tratamientos.</p></div>
-      </li>
-    </ol>
-  </section>
-
-  <section class="wrap" id="stack">
-    <h2 class="title">Stack</h2>
-    <dl class="stack">
-      <div><dt>Backend</dt><dd>PHP 8, Laravel 8–11, GraphQL, Inertia.js</dd></div>
-      <div><dt>Datos y búsqueda</dt><dd>MongoDB Atlas, MySQL, SQL Server, Redis, Atlas Search, Vector Search</dd></div>
-      <div><dt>AWS</dt><dd>Lambda, SQS, SNS, S3, CloudFront, Lambda@Edge, Step Functions, Serverless Framework</dd></div>
-      <div><dt>IA e integraciones</dt><dd>OpenAI, embeddings y RAG, Mercado Pago, YouTube API, Meta Graph API</dd></div>
-      <div><dt>Frontend</dt><dd>Vue 3, JavaScript, TypeScript, Tailwind CSS, Bootstrap</dd></div>
-      <div><dt>Herramientas</dt><dd>Docker, Linux, Nginx, Git, GitHub, GitLab, Postman</dd></div>
-    </dl>
-    <h3 class="sub">Formación</h3>
-    <ul class="more">
-      <li><b>Computación e Informática</b><span>Profesional técnico, I.S.T.P. San Pedro del Valle de Mala, 2016 – 2018.</span></li>
-      <li><b>Cursos presenciales de AWS</b><span>Developing on AWS, Architecting on AWS, Well-Architected, Cloud Practitioner Essentials y Technical Essentials, 2023.</span></li>
-    </ul>
-  </section>
-
-  <section class="contact" id="contacto">
-    <div class="wrap">
-      <div>
-        <h2>¿Tienes un sistema por construir o mejorar?</h2>
-        <p>Cuéntame qué necesitas. Trabajo desde Lima, Perú.</p>
-        <a class="mail" href="https://wa.me/51933480104?text=Hola%20Luis%2C%20vi%20tu%20portfolio%20y%20quiero%20conversar%20contigo.">WhatsApp: +51 933 480 104</a>
+        <p class="comp"><b>Composición</b> Laravel, Vue 2, Bootstrap 4, MySQL</p>
+      </article>
+      <article class="label">
+        <h3>Programas Streaming</h3>
+        <p class="what">El módulo que mide los programas del grupo en siete redes sociales.</p>
         <ul>
-          <li><a href="mailto:aurisruizluis@gmail.com">aurisruizluis@gmail.com</a></li>
-          <li><a href="https://www.linkedin.com/in/luisfruiz96">LinkedIn</a></li>
-          <li><a href="https://github.com/luisfruiz19">GitHub</a></li>
-          <li><a href="pdf/CV_Luis_Auris_Ruiz.pdf" download>Descargar CV</a></li>
+          <li>Sincroniza métricas cada hora.</li>
+          <li>Asigna cada video a su programa.</li>
+          <li>Genera cierres semanales y mensuales.</li>
         </ul>
-      </div>
+        <p class="comp"><b>Composición</b> Laravel, AWS Lambda, YouTube API, Meta Graph API, Metricool</p>
+      </article>
     </div>
-  </section>
-</main>
+    <h3>También hice</h3>
+    <ul class="more">
+      <li><b>Capacitaciones</b> Cursos para colaboradores, con cuestionarios y certificados en PDF.</li>
+      <li><b>Ventas con facturación electrónica</b> Comprobantes para SUNAT con Greenter.</li>
+      <li><b><a href="https://packagist.org/packages/luisrolespermisos/luispermisos">Roles y permisos</a></b> Paquete propio para Laravel.</li>
+      <li><b><a href="https://github.com/luisfruiz19/repository">Repository</a></b> Paquete para Laravel que genera controladores y repositorios.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap" id="experiencia">
+  <h2>Experiencia</h2>
+  <div class="years" aria-hidden="true"><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+  <ol class="jobs">
+    <li style="--from:50;--to:108"><div class="bar"></div><div class="job"><h3>Grupo La República Publicaciones</h3><p>Desarrollador Fullstack. Marzo 2022 – actualidad</p></div></li>
+    <li style="--from:24;--to:96"><div class="bar"></div><div class="job"><h3>Centro de Altos Estudios Nacionales</h3><p>Sistema académico institucional. Enero 2020 – diciembre 2025</p></div></li>
+    <li style="--from:4;--to:18"><div class="bar"></div><div class="job"><h3>Policlínico Madre del Amor Hermoso</h3><p>Sistema de gestión clínica. Mayo 2018 – junio 2019</p></div></li>
+  </ol>
+
+  <dl class="stack">
+    <div><dt>Backend</dt><dd>PHP 8, Laravel 8–11, GraphQL, Inertia.js</dd></div>
+    <div><dt>Frontend</dt><dd>Vue 3, JavaScript, TypeScript, Tailwind CSS, Bootstrap</dd></div>
+    <div><dt>Datos</dt><dd>MongoDB Atlas, MySQL, SQL Server, Redis, Vector Search</dd></div>
+    <div><dt>Nube</dt><dd>AWS Lambda, SQS, SNS, S3, CloudFront, Step Functions, Docker</dd></div>
+    <div><dt>Integraciones</dt><dd>OpenAI, Mercado Pago, YouTube API, Meta Graph API</dd></div>
+    <div><dt>Formación</dt><dd>Técnico en Computación e Informática, I.S.T.P. San Pedro del Valle de Mala. Cinco cursos presenciales de AWS en 2023.</dd></div>
+  </dl>
+</section>
+
+<footer class="contact" id="contacto">
+  <div class="wrap">
+    <h2>¿Tomamos medidas?</h2>
+    <p>Cuéntame qué hace tu negocio y qué te está quitando tiempo.</p>
+    <a class="btn dark" href="https://wa.me/51933480104?text=Hola%20Luis%2C%20vi%20tu%20portfolio%20y%20quiero%20conversar%20contigo.">Escríbeme al 933 480 104</a>
+    <ul>
+      <li><a href="mailto:aurisruizluis@gmail.com">aurisruizluis@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/luisfruiz96">LinkedIn</a></li>
+      <li><a href="https://github.com/luisfruiz19">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
 
 <script src="js/main.js" defer></script>
 </body>
