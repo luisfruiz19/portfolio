@@ -81,8 +81,8 @@ function drawTape() {
 const wave = (size, seed) => (t) => size * Math.sin(t * Math.PI * 1.5 + seed * 2.1);
 const FILLS = ['#ffffff', 'url(#raya)', 'url(#cuadro)'];
 const DEFS = `<defs>
-  <pattern id="raya" width="14" height="14" patternUnits="userSpaceOnUse"><path fill="#ff8069" d="M0 0h14v14H0z"/><path fill="#ff9682" d="M0 0h3v14H0z"/></pattern>
-  <pattern id="cuadro" width="24" height="24" patternUnits="userSpaceOnUse"><path fill="#a9d9ff" d="M0 0h24v24H0z"/><path fill="#c4e5ff" d="M0 0h12v24H0z"/><path fill="#fff" fill-opacity=".35" d="M0 0h24v12H0z"/></pattern>
+  <pattern id="raya" width="14" height="14" patternUnits="userSpaceOnUse"><path fill="#fbebb0" d="M0 0h14v14H0z"/><path fill="#fdf4d2" d="M0 0h3v14H0z"/></pattern>
+  <pattern id="cuadro" width="24" height="24" patternUnits="userSpaceOnUse"><path fill="#e3f1ea" d="M0 0h24v24H0z"/><path fill="#d6eae0" d="M0 0h12v24H0z"/><path fill="#fff" fill-opacity=".35" d="M0 0h24v12H0z"/></pattern>
 </defs>`;
 
 function rowsFor(count, narrow) {
