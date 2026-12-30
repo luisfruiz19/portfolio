@@ -1,284 +1,221 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Luis F Ruiz.</title>
-    <link rel="stylesheet" href="/css/style.css">
-    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous"/>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Luis Auris Ruiz | Desarrollador Fullstack</title>
+  <meta name="description" content="Desarrollador Fullstack con más de 6 años de experiencia en Laravel, Vue.js, MongoDB y AWS: CMS para medios, suscripciones con pagos en línea y sistemas académicos.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Luis Auris Ruiz | Desarrollador Fullstack">
+  <meta property="og:description" content="Laravel, Vue.js, MongoDB y AWS. CMS para medios, suscripciones con pagos en línea y sistemas académicos.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..750&display=swap">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<nav class="navbar">
-    <div class="max-width">
-        <div class="logo">
-            <a href="#">Portfo<span>lio.</span>
-            </a>
-        </div>
-        <ul class="menu">
-            <li><a href="#home" class="menu-btn">Inicio</a></li>
-            <li><a href="#about" class="menu-btn">Acerca de</a></li>
-            <li><a href="#proyect" class="menu-btn">Proyectos</a></li>
-            <li><a href="#skills" class="menu-btn">Habilidades</a></li>
-            <li><a href="#contact" class="menu-btn">Contacto</a></li>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="top wrap">
+  <a class="brand" href="#inicio">Luis Auris Ruiz</a>
+  <nav aria-label="Principal">
+    <ul>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="contenido">
+  <section class="hero wrap" id="inicio">
+    <div class="hero-text">
+      <h1>Construyo plataformas de noticias, suscripciones y pagos.</h1>
+      <p class="lead">Soy Luis, desarrollador Fullstack. Llevo más de 6 años creando sistemas a medida con Laravel, Vue.js, MongoDB y AWS, desde el análisis hasta la puesta en producción.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://wa.me/51933480104?text=Hola%20Luis%2C%20vi%20tu%20portfolio%20y%20quiero%20conversar%20contigo.">Escríbeme por WhatsApp</a>
+        <a class="btn" href="pdf/CV_Luis_Auris_Ruiz.pdf" download>Descargar CV</a>
+      </div>
+    </div>
+
+    <div class="flows">
+      <h2>Qué pasa cuando alguien…</h2>
+      <div class="tabs" hidden>
+        <button type="button" id="tab-publicar" aria-controls="flow-publicar">publica</button>
+        <button type="button" id="tab-suscribir" aria-controls="flow-suscribir">se suscribe</button>
+        <button type="button" id="tab-buscar" aria-controls="flow-buscar">busca</button>
+      </div>
+
+      <div class="flow" id="flow-publicar">
+        <h3>Publica una nota</h3>
+        <ol>
+          <li><b>Cronos</b><span>La redacción publica desde el CMS, hecho en Laravel.</span></li>
+          <li><b>SQS</b><span>El cambio entra a una cola y el editor sigue trabajando.</span></li>
+          <li><b>Lambda y Step Functions</b><span>Coordinan qué limpiar en cada sitio: nota, portada y taxonomías.</span></li>
+          <li><b>CloudFront</b><span>Se invalida la caché web y AMP.</span></li>
+          <li><b>SNS</b><span>Avisa del resultado.</span></li>
+        </ol>
+      </div>
+
+      <div class="flow" id="flow-suscribir">
+        <h3>Se suscribe</h3>
+        <ol>
+          <li><b>LR Focus</b><span>El lector se registra o entra con Google o Facebook.</span></li>
+          <li><b>Mercado Pago</b><span>Autoriza el cobro recurrente del plan.</span></li>
+          <li><b>Webhook</b><span>Notifica cada pago al backend.</span></li>
+          <li><b>Suscripción</b><span>Pasa a activa, suspendida o inactiva.</span></li>
+          <li><b>Lambda@Edge</b><span>Decide si se muestra contenido premium o con publicidad.</span></li>
+        </ol>
+      </div>
+
+      <div class="flow" id="flow-buscar">
+        <h3>Busca un tema</h3>
+        <ol>
+          <li><b>Notas y recetas</b><span>El contenido de La República y Buenazo.</span></li>
+          <li><b>OpenAI</b><span>Convierte cada texto en un embedding.</span></li>
+          <li><b>MongoDB Atlas</b><span>Guarda los vectores con cuantización escalar y binaria.</span></li>
+          <li><b>Vector Search</b><span>Encuentra resultados por significado, además de por palabra.</span></li>
+          <li><b>RAG</b><span>Usa esos resultados como base para responder.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="proyectos">
+    <h2 class="title">Proyectos</h2>
+
+    <article class="project">
+      <header>
+        <h3>Cronos</h3>
+        <p>CMS multisitio del Grupo La República</p>
+      </header>
+      <div>
+        <p>El sistema con el que se publican La República, Líbero, El Popular, Wapa y Buenazo, entre otras marcas.</p>
+        <ul>
+          <li>Migré notas, revisiones, autores, imágenes y videos desde Arc Publishing.</li>
+          <li>Desarrollé el bloqueo de notas en tiempo real, los borradores con historial y la publicación programada.</li>
+          <li>Integré IA para la redacción: titulares, resúmenes, corrector y audio de las notas.</li>
+          <li>Automaticé la invalidación de caché y el envío de URLs a Google.</li>
         </ul>
-        <div class="menu-btn">
-            <i class="fas fa-bars"></i>
-        </div>
+        <p class="tech">Laravel, GraphQL, Vue 3, MongoDB Atlas, Redis, AWS, OpenAI</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <header>
+        <h3>LR Focus</h3>
+        <p>Plataforma de suscripciones digitales</p>
+      </header>
+      <div>
+        <p>Registro, cobro y acceso al contenido premium, con el backoffice que usa el equipo para administrarlo.</p>
+        <ul>
+          <li>Construí desde cero la API de autenticación, con pruebas automatizadas.</li>
+          <li>Integré suscripciones recurrentes con Mercado Pago: cobros, webhooks y cambio de tarjeta.</li>
+          <li>Desarrollé el muro de pago en el borde de la red, con Lambda@Edge.</li>
+          <li>Creé dashboards de ventas, ingresos y churn, y Misti, un agente de IA que responde consultas sobre ellos.</li>
+        </ul>
+        <p class="tech">Laravel, Inertia, Vue 3, Mercado Pago, Lambda@Edge, OpenAI</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <header>
+        <h3>Programas Streaming</h3>
+        <p>Analítica de audiencia y redes</p>
+      </header>
+      <div>
+        <p>Diseñé el módulo que mide los programas de streaming del grupo en siete redes sociales.</p>
+        <ul>
+          <li>Sincroniza métricas cada hora desde YouTube, Meta y Metricool.</li>
+          <li>Asigna cada video a su programa y genera cierres semanales y mensuales.</li>
+          <li>Estima los ingresos de YouTube.</li>
+        </ul>
+        <p class="tech">Laravel, AWS Lambda, YouTube API, Meta Graph API, Metricool</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <header>
+        <h3>CAEN Core</h3>
+        <p>Sistema académico del CAEN EPG</p>
+      </header>
+      <div>
+        <p>Reúne inscripción, admisión, matrícula, cobranzas, grados y títulos, y validaciones en un solo sistema.</p>
+        <ul>
+          <li>Participé en el diseño, el desarrollo y la implementación.</li>
+          <li>Migré y reestructuré las bases de datos.</li>
+          <li>Capacité a las personas que lo usan a diario.</li>
+        </ul>
+        <p class="tech">Laravel, Vue 2, Bootstrap 4, MySQL</p>
+      </div>
+    </article>
+
+    <h3 class="sub">También hice</h3>
+    <ul class="more">
+      <li><b>Capacitaciones</b><span>Cursos para colaboradores, con cuestionarios calificados y certificados en PDF.</span></li>
+      <li><b>Ventas con facturación electrónica</b><span>Emisión de comprobantes para SUNAT con Greenter.</span></li>
+      <li><b>Gestión de restaurante</b><span>Mesas, pedidos, inventario y caja, con Laravel y Vue.js.</span></li>
+      <li><b><a href="https://packagist.org/packages/luisrolespermisos/luispermisos">Roles y permisos</a></b><span>Paquete propio para Laravel, publicado en Packagist.</span></li>
+      <li><b><a href="https://github.com/luisfruiz19/repository">Repository</a></b><span>Paquete para Laravel que genera controladores y repositorios.</span></li>
+    </ul>
+  </section>
+
+  <section class="wrap" id="experiencia">
+    <h2 class="title">Experiencia</h2>
+    <ol class="jobs">
+      <li>
+        <p class="when">2022 – actualidad</p>
+        <div><h3>Grupo La República Publicaciones</h3><p>Desarrollador Fullstack. Backend, frontend e infraestructura de los productos digitales del grupo.</p></div>
+      </li>
+      <li>
+        <p class="when">2020 – 2025</p>
+        <div><h3>Centro de Altos Estudios Nacionales (CAEN EPG)</h3><p>Sistema académico institucional y aplicaciones web para la gestión administrativa.</p></div>
+      </li>
+      <li>
+        <p class="when">2018 – 2019</p>
+        <div><h3>Policlínico Madre del Amor Hermoso</h3><p>Sistema de gestión clínica en Java y SQL Server para pacientes, historias médicas y tratamientos.</p></div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wrap" id="stack">
+    <h2 class="title">Stack</h2>
+    <dl class="stack">
+      <div><dt>Backend</dt><dd>PHP 8, Laravel 8–11, GraphQL, Inertia.js</dd></div>
+      <div><dt>Datos y búsqueda</dt><dd>MongoDB Atlas, MySQL, SQL Server, Redis, Atlas Search, Vector Search</dd></div>
+      <div><dt>AWS</dt><dd>Lambda, SQS, SNS, S3, CloudFront, Lambda@Edge, Step Functions, Serverless Framework</dd></div>
+      <div><dt>IA e integraciones</dt><dd>OpenAI, embeddings y RAG, Mercado Pago, YouTube API, Meta Graph API</dd></div>
+      <div><dt>Frontend</dt><dd>Vue 3, JavaScript, TypeScript, Tailwind CSS, Bootstrap</dd></div>
+      <div><dt>Herramientas</dt><dd>Docker, Linux, Nginx, Git, GitHub, GitLab, Postman</dd></div>
+    </dl>
+    <h3 class="sub">Formación</h3>
+    <ul class="more">
+      <li><b>Computación e Informática</b><span>Profesional técnico, I.S.T.P. San Pedro del Valle de Mala, 2016 – 2018.</span></li>
+      <li><b>Cursos presenciales de AWS</b><span>Developing on AWS, Architecting on AWS, Well-Architected, Cloud Practitioner Essentials y Technical Essentials, 2023.</span></li>
+    </ul>
+  </section>
+
+  <section class="contact" id="contacto">
+    <div class="wrap">
+      <div>
+        <h2>¿Tienes un sistema por construir o mejorar?</h2>
+        <p>Cuéntame qué necesitas. Trabajo desde Lima, Perú.</p>
+        <a class="mail" href="https://wa.me/51933480104?text=Hola%20Luis%2C%20vi%20tu%20portfolio%20y%20quiero%20conversar%20contigo.">WhatsApp: +51 933 480 104</a>
+        <ul>
+          <li><a href="mailto:aurisruizluis@gmail.com">aurisruizluis@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/luisfruiz96">LinkedIn</a></li>
+          <li><a href="https://github.com/luisfruiz19">GitHub</a></li>
+          <li><a href="pdf/CV_Luis_Auris_Ruiz.pdf" download>Descargar CV</a></li>
+        </ul>
+      </div>
     </div>
-</nav>
+  </section>
+</main>
 
-<section class="home" id="home">
-    <div class="max-width">
-        <div class="home-content">
-            <div class="text-1">
-                <div class="father__lottie">
-                    <lottie-player class="lottie" src="https://assets2.lottiefiles.com/private_files/lf30_WdTEui.json"  background="transparent"  speed="1"  loop  autoplay>
-                    </lottie-player>
-                </div>
-                Hola, mi nombre es
-            </div>
-            <div class="text-2">Luis Ruiz</div>
-            <div class="text-3">y soy <span>Programador</span></div>
-            <a href="#contact" class="hire__me">Contáctame</a>
-        </div>
-    </div>
-</section>
-
-<section class="about" id="about">
-    <div class="max-width">
-        <h2 class="title">Acerca de mí</h2>
-        <div class="about-content">
-            <div class="column left">
-                <img src="/images/profile.jpg" class="profile-img" alt="Mi foto">
-            </div>
-            <div class="column right">
-                <div class="text">
-                    <span>Programador Back-End</span></div>
-                <p>
-                    Actualmente tengo 25 años, soy técnico en la carrera de informática, con aproximadamente 2 años y medio de experiencia, con tecnología PHP Framework Laravel del lado del servidor y Vue.js del lado del cliente.
-   
-                </p>
-                <div class="father__cv">
-                    <a href="pdf/PROGRAMADOR.pdf" target="__blank">Descargar CV</a>        
-                </div>
-                  
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="proyect" id="proyect">
-    <div class="max-width">
-        <h2 class="title">Proyectos</h2>
-        <div class="proyect-content">
-            <div class="card-proyect-one">
-                <div class="card-title">
-                    Sistema Digital de Tramite Documentario
-                </div>
-                <div class="card-body">
-                    <div class="father_img">
-                        <img src="/images/tradoc.png" alt="">
-                    </div>
-                   
-                    <span>
-                        <p>Realizado con Laravel,Vue.js,Vue Router,Vuex,
-                           cumple la funcionalidad de realizar tramites internos
-                           de la entidad tal como Hojas de coordinacion, Informes,
-                           Cartas,Memorandum entre las distintintas oficinas que se
-                           encuentren.
-                        </p>    
-                    </span>
-                    <small>Participé del proyecto</small>    
-                </div>
-                <div class="card-footer">
-                    <a href="https://testtradoc.caen.edu.pe/#/" target="__blank">Ver Proyecto</a>   
-                </div>
-            </div>
-            <div class="card-proyect-two">
-                <div class="card-title">
-                    Sistema de Admision y Matriculas
-                </div>
-                <div class="card-body">
-                    <div class="father_img">
-                        <img src="/images/admision.png" alt=""> 
-                    </div>
-                   
-                    <span>
-                        <p>
-                            Realizado con Laravel,Vue.js,Vue Router,Vuex,
-                            cumple la funcionalidad de realizar admisiones de alumnos preinscritos,
-                            distinguiendo sus evaluaciones,y segun su evaluacion enviar a matriculados 
-                        </p>
-                            
-                    </span>   
-                    <small>Participé del proyecto</small>
-                </div>
-                <div class="card-footer">
-                     <a href="https://testmatriculas.caen.edu.pe/#/" target="__blank">Ver Proyecto</a>       
-                </div>
-            </div>
-            <div class="card-proyect-three">
-                <div class="card-title">
-                    Modulo de Pagos
-                </div>
-                <div class="card-body">
-                    <div class="father_img">
-                        <img src="/images/pagos.png" alt="">
-                    </div>
-                    
-                    <span>
-                        <p>Realizado con Laravel,Vue.js,Vue Router,Vuex,
-                            cumple la funcionalidad de crear sus cronograma de pagos de los alumnos
-                             
-                        </p>    
-                    </span>     
-                    <small>Participé del proyecto</small>
-                </div>
-                <div class="card-footer">
-                    <a href="https://testcobranzas.caen.edu.pe/#/" target="__blank">Ver Proyecto</a> 
-                </div>
-            </div>
-            <div class="card-proyect-four">
-                <div class="card-title">
-                    Roles y Permisos
-                </div>
-                <div class="card-body">
-                    <div class="father_img">
-                        <img src="/images/roles.png" alt="">
-                    </div>
-                    <span>
-                        <p>Libreria personal para laravel que contiene roles y permisos</p>    
-                    </span>
-                    <small>Realizado</small>     
-                </div>
-                <div class="card-footer">
-                    <a href="https://packagist.org/packages/luisrolespermisos/luispermisos" target="__blank">Ver Proyecto</a> 
-                </div>
-            </div>
-            <div class="card-proyect-five">
-                <div class="card-title">
-                    Repositorio
-                </div>
-                <div class="card-body">
-                    <div class="father_img">
-                        <img src="/images/patron.png" alt="">
-                    </div>
-                    <span>
-                        <p>Libreria de repositorio para laravel que crea controladores y repositorios</p>    
-                    </span>
-                    <small>Realizado</small>     
-                </div>
-                <div class="card-footer">
-                    <a href="https://github.com/luisfruiz19/repository" target="__blank">Ver Proyecto</a> 
-                </div>
-            </div>
-            
-        </div>
-    </div>
-</section>
-
-<section class="skills" id="skills">
-    <div class="max-width">
-        <h2 class="title">Habilidades</h2>
-        <div class="skills-content">
-            <div class="technology-icon">
-                <img src="images/laravel.png" alt="">
-                <span>Laravel</span>
-            </div>
-            <div class="technology-icon">
-                <img src="images/graphql.webp" alt="">
-                <span>GraphQL</span>
-            </div>
-            <div class="technology-icon">
-                <img src="images/vue.png" alt="">
-                <span>Vue.js</span>
-            </div>
-            <div class="technology-icon">
-                <img src="images/angular.svg" alt="">
-                <span>Angular</span>
-            </div>
-            <div class="technology-icon">
-                <img src="images/javascript.png" alt="">
-                <span>Javascript</span>
-            </div>
-            <div class="technology-icon">
-                <img src="images/jquery.svg" alt="">
-                <span>JQuery</span>
-            </div>
-            <div class="technology-icon">
-                <img src="images/mysql.svg" alt="">
-                <span>MySql</span>
-            </div>
-            <div class="technology-icon">
-                <img src="images/mongodb.png" alt="">
-                <span>MongoDB</span>
-            </div>
-            <div class="technology-icon">
-                <img src="images/sql.png" alt="">
-                <span>SQL Server</span>
-            </div>
-            <div class="technology-icon">
-                <img src="images/html.svg" alt="">
-                <span>HTML5</span>
-            </div>
-            <div class="technology-icon">
-                <img src="images/bootstrap.png" alt="">
-                <span>Bootstrap4</span>
-            </div>
-            <div class="technology-icon">
-                <img src="images/git.svg" alt="">
-                <span>Git</span>
-            </div>
-            <div class="technology-icon">
-                <img src="images/api.png" alt="">
-                <span>Api Rest</span>
-            </div>
-            <div class="technology-icon">
-                <img src="images/ajax.png" alt="">
-                
-            </div>
-        </div>
-    </div>
-</section>
-
-<section class="contact" id="contact">
-    <div class="max-width">
-        <h2 class="title">Contacto</h2>
-        <div class="contact-content">
-            <div class="father__input">
-                <input type="text" placeholder="Nombre Completo" class="input">
-            </div>
-            <div class="father__input">
-                <input type="email" placeholder="Email" class="input">
-            </div>
-            <div class="father__input">
-                <input type="text" placeholder="Celular" class="input">
-            </div>
-            <div class="father__input">
-                <textarea cols="30" rows="10" placeholder="Escribe tu mensaje aquí..."></textarea>
-            </div>
-            <div class="btn">
-                <button type="button" class="send">Enviar</button>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-    <footer>
-         <small>&copy; Copyright, All Rights Reserved</small> 
-    </footer> 
-
-
-
-
-<script
-  src="https://code.jquery.com/jquery-3.6.0.min.js"
-  integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4="
-  crossorigin="anonymous"></script>
-<script src="/js/main.js"></script>
-<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+<script src="js/main.js" defer></script>
 </body>
-
 </html>
